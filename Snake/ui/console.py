@@ -50,28 +50,18 @@ class Console:
 
         t = Texttable()
 
-        # header: doar coloanele (0..size-1) sau le poți scoate dacă vrei
-        header = [" "]
-        j = 0
-        while j < size:
-            header.append(str(j))
-            j += 1
-        t.header(header)
-
         i = 0
         while i < size:
-            row = [str(i)]
+            row = []
             j = 0
             while j < size:
                 ch = "."
                 if (i, j) == snake[0]:
                     ch = "*"
-                else:
-                    if (i, j) in snake:
-                        ch = "+"
-                    else:
-                        if (i, j) in apples:
-                            ch = "a"
+                elif (i, j) in snake:
+                    ch = "+"
+                elif (i, j) in apples:
+                    ch = "a"
                 row.append(ch)
                 j += 1
             t.add_row(row)
@@ -79,4 +69,5 @@ class Console:
 
         print(t.draw())
         print()
+
 
