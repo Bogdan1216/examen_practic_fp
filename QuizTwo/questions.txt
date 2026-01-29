@@ -1,0 +1,5 @@
+1|Which of the following is correct?|a|b|c|b
+2|2+2=?|3|4|5|4
+3|Capital of Romania?|Cluj|Bucharest|Iasi|Bucharest
+4|Python is?|snake|language|car|language
+5|UBB is in?|Cluj|Timisoara|Bacau|Cluj

@@ -1,0 +1,18 @@
+block 2 2
+XX
+XX
+
+blinker 3 3
+...
+XXX
+...
+
+tub 3 3
+.X.
+X.X
+.X.
+
+glider 3 3
+.X.
+..X
+XXX
